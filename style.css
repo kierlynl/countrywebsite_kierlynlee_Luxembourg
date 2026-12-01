@@ -1,17 +1,23 @@
+.flex{
+    display:flex;
+}
+
 nav{
-  padding:5px
+  padding:10px
 }
 
 nav a{
-  color:black;
-  margin:0 10px 0 10px;
+  flex:1;
+  text-align:center;
+  padding:10px;
+  transition:0.5s
   display:inline-block;
   width:20%;
-  text-align:center;
+  margin:0 10px 10px;
 }
 
-*{
-  font-family:Arial;
+body{
+  font-family:Georgia;
 }
 
 a{
@@ -19,15 +25,14 @@ a{
 }
 
 nav a:hover{
-  border-bottom: 2px solid black;
+  border-bottom: 3px solid red;
 }
 
-.banner{
-  background-color:blue;
+.rbanner{
+  background-color:red;
   color:white;
 }
 
 .main{
-  font-size:larger;
-  color:blue;
+  font-size:33px;
 }
