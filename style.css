@@ -46,6 +46,9 @@ nav a:hover{
   align-items:center;
   justify-content:center;
   padding:15px;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+  animation: myAnimation infinite;
 }
 
 .navi{
@@ -73,6 +76,13 @@ nav a:hover{
   justify-content:center;
   align-items:center;
   flex-direction:row;
+  border-radius:9px;
+  border-radius:7px;
+  animation-name: fadeAnimation;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 .culpics{
@@ -81,8 +91,28 @@ nav a:hover{
   justify-content:center;
   align-items:center;
   flex-direction:column;
+  border-radius:9px;
+  float:left;
+  animation-name: fadeAnimation;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 .cul{
-  color:black;
+  color:white;
+  background-color:#51ADDA;
+  font-size:35px;
+  border-radius:7px;
+}
+
+@keyframes myAnimation {
+  from {background-color:#EA141D;}
+  to {background-color:#51ADDA;}
+}
+
+@keyframes fadeAnimation {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
 }
