@@ -46,9 +46,6 @@ nav a:hover{
   align-items:center;
   justify-content:center;
   padding:15px;
-  animation-name: myAnimation;
-  animation-duration: 4s;
-  animation: myAnimation infinite;
 }
 
 .navi{
@@ -66,6 +63,7 @@ nav a:hover{
   text-align:center;
   background-color:#51ADDA;
   color:white;
+  border-radius:9px;
 }
 
 .mainpics{
@@ -77,12 +75,12 @@ nav a:hover{
   align-items:center;
   flex-direction:row;
   border-radius:9px;
-  border-radius:7px;
   animation-name: fadeAnimation;
   animation-duration: 1.4s;
   animation-timing-function: ease;
   animation-direction: normal;
   animation-fill-mode: both;
+  box-shadow:10px 15px #51ADDA;
 }
 
 .culpics{
@@ -98,18 +96,42 @@ nav a:hover{
   animation-timing-function: ease;
   animation-direction: normal;
   animation-fill-mode: both;
+  box-shadow:10px 15px #51ADDA;
 }
 
 .cul{
   color:white;
   background-color:#51ADDA;
-  font-size:35px;
-  border-radius:7px;
+  font-size:30px;
+  border-radius:9px;
+  flex-direction:column;
+  margin:54px;
 }
 
-@keyframes myAnimation {
-  from {background-color:#EA141D;}
-  to {background-color:#51ADDA;}
+.landpics{
+  display:flex;
+  margin:20px;
+  justify-content:center;
+  align-items:center;
+  flex-direction:row;
+  border-radius:9px;
+  float:left;
+  animation-name: fadeAnimation;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
+  box-shadow:10px 15px #51ADDA;
+}
+
+.land{
+  display:flex;
+  flex:1;
+  font-size:25px;
+  text-align:center;
+  background-color:#51ADDA;
+  color:white;
+  border-radius:9px;
 }
 
 @keyframes fadeAnimation {
