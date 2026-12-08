@@ -13,6 +13,7 @@ nav a{
       align-items:center;
       justify-content:center;
       padding:20px;
+      border-radius:7px;
     }
 
 body{
@@ -46,6 +47,7 @@ nav a:hover{
   align-items:center;
   justify-content:center;
   padding:15px;
+  border-radius:7px;
 }
 
 .navi{
@@ -55,6 +57,7 @@ nav a:hover{
   align-items:center;
   justify-content:space-between;
   font-size:35px;
+  border-radius:7px;
 }
 
 .main{
@@ -64,6 +67,11 @@ nav a:hover{
   background-color:#51ADDA;
   color:white;
   border-radius:9px;
+  animation-name: fadeAnimation;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 .mainpics{
@@ -104,12 +112,19 @@ nav a:hover{
   background-color:#51ADDA;
   font-size:30px;
   border-radius:9px;
-  flex-direction:column;
   margin:54px;
+  text-align:center;
+  padding:10px;
+  animation-name: fadeAnimation;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 .landpics{
   display:flex;
+  flex:1;
   margin:20px;
   justify-content:center;
   align-items:center;
@@ -129,9 +144,19 @@ nav a:hover{
   flex:1;
   font-size:25px;
   text-align:center;
+  justify-content:center;
+  align-items:center;
   background-color:#51ADDA;
   color:white;
   border-radius:9px;
+  padding-top:17px;
+  padding-bottom:17px;
+  width:99%;
+  animation-name: fadeAnimation;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 @keyframes fadeAnimation {
