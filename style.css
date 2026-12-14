@@ -72,7 +72,7 @@ nav a:hover{
   color:white;
   border-radius:9px;
   animation-name: fadeAnimation;
-  animation-duration: 1.4s;
+  animation-duration: 1s;
   animation-timing-function: ease;
   animation-direction: normal;
   animation-fill-mode: both;
@@ -87,9 +87,10 @@ nav a:hover{
   align-items:center;
   flex-direction:row;
   border-radius:9px;
-  animation-name: fadeAnimation;
-  animation-duration: 1.4s;
+  animation-name: pulseAnimation;
+  animation-duration: 1s;
   animation-timing-function: ease;
+  animation-iteration-count: 1;
   animation-direction: normal;
   animation-fill-mode: both;
   box-shadow:10px 15px #51ADDA;
@@ -103,9 +104,10 @@ nav a:hover{
   flex-direction:column;
   border-radius:9px;
   float:left;
-  animation-name: fadeAnimation;
-  animation-duration: 1.4s;
+  animation-name: slideLeftAnimation;
+  animation-duration: 1s;
   animation-timing-function: ease;
+  animation-iteration-count: 1;
   animation-direction: normal;
   animation-fill-mode: both;
   box-shadow:10px 15px #51ADDA;
@@ -120,7 +122,7 @@ nav a:hover{
   text-align:center;
   padding:10px;
   animation-name: fadeAnimation;
-  animation-duration: 1.4s;
+  animation-duration: 1s;
   animation-timing-function: ease;
   animation-direction: normal;
   animation-fill-mode: both;
@@ -135,9 +137,10 @@ nav a:hover{
   flex-direction:row;
   border-radius:9px;
   float:left;
-  animation-name: fadeAnimation;
-  animation-duration: 1.4s;
+  animation-name: shakeAnimation;
+  animation-duration: 1s;
   animation-timing-function: ease;
+  animation-iteration-count: 1;
   animation-direction: normal;
   animation-fill-mode: both;
   box-shadow:10px 15px #51ADDA;
@@ -157,7 +160,7 @@ nav a:hover{
   padding-bottom:17px;
   width:99%;
   animation-name: fadeAnimation;
-  animation-duration: 1.4s;
+  animation-duration: 1s;
   animation-timing-function: ease;
   animation-direction: normal;
   animation-fill-mode: both;
@@ -190,6 +193,11 @@ nav a:hover{
   padding-top:17px;
   padding-bottom:17px;
   margin:10px;
+  animation-name: fadeAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
 }
 
 @keyframes fadeAnimation {
@@ -206,4 +214,20 @@ nav a:hover{
   0% {background-color:#EA141D;}
   60% {background-color:#51ADDA;}
   100% {background-color:#EA141D;}
+}
+
+@keyframes shakeAnimation {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); }
+  20%, 40%, 60%, 80% { transform: translateX(10px); }
+}
+
+@keyframes pulseAnimation {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+@keyframes slideLeftAnimation {
+  0% { transform: translateX(-100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
 }
