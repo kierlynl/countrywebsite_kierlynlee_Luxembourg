@@ -98,6 +98,7 @@ nav a:hover{
 
 .culpics{
   display:flex;
+  filter:none;
   margin:20px;
   justify-content:center;
   align-items:center;
@@ -170,7 +171,7 @@ nav a:hover{
   flex-direction:column;
   border-radius:9px;
   animation-name: flipAnimation;
-  animation-duration: 1s;
+  animation-duration: 1.5s;
   animation-timing-function: ease;
   animation-iteration-count: 1;
   animation-direction: normal;
@@ -196,6 +197,26 @@ nav a:hover{
   animation-name: fadeAnimation;
   animation-duration: 1s;
   animation-timing-function: ease;
+  animation-direction: normal;
+  animation-fill-mode: both;
+}
+
+.rgalpics{
+  flex:1;
+  animation-name: slideRightAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: both;
+}
+
+.lgalpics{
+  flex:1;
+  animation-name: slideLeftAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-iteration-count: 1;
   animation-direction: normal;
   animation-fill-mode: both;
 }
@@ -229,5 +250,10 @@ nav a:hover{
 
 @keyframes slideLeftAnimation {
   0% { transform: translateX(-100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideRightAnimation {
+  0% { transform: translateX(100px); opacity: 0; }
   100% { transform: translateX(0); opacity: 1; }
 }
