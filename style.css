@@ -203,22 +203,28 @@ nav a:hover{
 
 .rgalpics{
   flex:1;
+  filter:none;
   animation-name: slideRightAnimation;
   animation-duration: 1s;
   animation-timing-function: ease;
   animation-iteration-count: 1;
   animation-direction: normal;
   animation-fill-mode: both;
+  padding:11px;
+  border-radius:23px;
 }
 
 .lgalpics{
   flex:1;
+  filter:none;
   animation-name: slideLeftAnimation;
   animation-duration: 1s;
   animation-timing-function: ease;
   animation-iteration-count: 1;
   animation-direction: normal;
   animation-fill-mode: both;
+  padding:11px;
+  border-radius:23px;
 }
 
 @keyframes fadeAnimation {
